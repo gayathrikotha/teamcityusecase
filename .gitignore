@@ -1,0 +1,13 @@
+# Ignore Terraform working directory anywhere in the repo
+**/.terraform/
+
+# Terraform state files
+**/terraform.tfstate
+**/terraform.tfstate.*
+
+# Provider lock filee
+**/.terraform.lock.hcl
+
+# Crash logs
+crash.log
+crash.*.log
